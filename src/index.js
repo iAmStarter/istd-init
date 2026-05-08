@@ -5,7 +5,7 @@ import { initGit, isGitRepo } from './installers/git.js';
 import { createGitignore, createReadme } from './installers/files.js';
 import { ui } from './ui.js';
 
-const VERSION = '0.1.0';
+const VERSION = '0.1.1';
 
 function parseArgs(args) {
   const opts = {

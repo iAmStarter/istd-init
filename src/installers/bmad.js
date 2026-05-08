@@ -9,6 +9,8 @@ export async function installBmad(config) {
       'bmad-method',
       'install',
       '--yes',
+      '--directory',
+      process.cwd(),
       '--modules',
       config.modules.join(','),
       '--tools',
