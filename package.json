@@ -1,0 +1,45 @@
+{
+  "name": "istd-init",
+  "version": "0.1.0",
+  "description": "Initialize a project with BMAD-METHOD pre-configured in one command",
+  "type": "module",
+  "bin": {
+    "istd-init": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "bmad",
+    "bmad-method",
+    "init",
+    "scaffold",
+    "cli",
+    "ai-agile"
+  ],
+  "author": "Theerasak Duangkaew",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iAmStarter/istd-init.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iAmStarter/istd-init/issues"
+  },
+  "homepage": "https://github.com/iAmStarter/istd-init#readme",
+  "dependencies": {
+    "execa": "^9.5.1",
+    "ora": "^8.1.1",
+    "picocolors": "^1.1.1",
+    "prompts": "^2.4.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

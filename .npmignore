@@ -1,0 +1,8 @@
+test/
+.github/
+.vscode/
+.idea/
+*.log
+.env
+.DS_Store
+Thumbs.db
